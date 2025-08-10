@@ -1,5 +1,7 @@
 # Expense Tracker
 
+> **Note**: This project was developed using [Claude Code](https://github.com/anthropics/claude-code)
+
 A modern, professional NextJS expense tracking application for managing personal finances. Built with TypeScript, Tailwind CSS, and featuring a clean, intuitive interface.
 
 ## 🌟 Features
